@@ -1,8 +1,8 @@
 <h1 align="center">DawnStation compatibility list</h1>
 
 <p align="center">
-  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-58-6f42c1">
-  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-199-f0883e">
+  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-59-6f42c1">
+  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-201-f0883e">
   <img alt="PS4 homebrew" src="https://img.shields.io/badge/PS4-homebrew-003791">
 </p>
 
@@ -25,7 +25,7 @@ those emulators. This is every game tested on DawnStation so far: how far it get
 does about it. The fixes and settings are built in and apply by themselves when the game starts: there's nothing to
 install or set.
 
-**58 games tested:** 47 Playable, 10 Ingame, 1 Loadable. **141 more discs** (other regions, demos)
+**59 games tested:** 48 Playable, 10 Ingame, 1 Loadable. **142 more discs** (other regions, demos)
 get the same fixes or settings, untested.
 
 ## Statuses
@@ -104,6 +104,7 @@ Cores are named as in a game's Options: Core 0 (Bully), Core 1 (Jak X), and so o
 | 56 | Ultimate Spider-Man | SLUS-20870 | Playable | *Next update:* the broken shadows (dark shapes in the wrong places) are gone: the game's own stencil shadows are switched off; Spider-Man's own shadow stays. Tested on a PS4 Pro | SLUS-21285, SLES-53390, SLES-53391, SLES-53672, TCPS-10158 (the same fix, untested) |
 | 57 | Return to Castle Wolfenstein: Operation Resurrection | SLUS-20297 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
 | 58 | Cake Mania: Baker's Challenge | SLUS-21764 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
+| 59 | Haunting Ground | SLUS-21075 | Playable | *Next update:* the dotted lines along the characters' shadows are gone. Tested on a PS4 Pro | SLES-52877 (the same fix, untested) |
 
 ## Good to know
 
