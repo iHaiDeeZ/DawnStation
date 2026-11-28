@@ -1,8 +1,8 @@
 <h1 align="center">DawnStation compatibility list</h1>
 
 <p align="center">
-  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-55-6f42c1">
-  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-191-f0883e">
+  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-56-6f42c1">
+  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-197-f0883e">
   <img alt="PS4 homebrew" src="https://img.shields.io/badge/PS4-homebrew-003791">
 </p>
 
@@ -25,7 +25,7 @@ those emulators. This is every game tested on DawnStation so far: how far it get
 does about it. The fixes and settings are built in and apply by themselves when the game starts: there's nothing to
 install or set.
 
-**55 games tested:** 44 Playable, 10 Ingame, 1 Loadable. **136 more discs** (other regions, demos)
+**56 games tested:** 45 Playable, 10 Ingame, 1 Loadable. **141 more discs** (other regions, demos)
 get the same fixes or settings, untested.
 
 ## Statuses
@@ -101,6 +101,7 @@ Cores are named as in a game's Options: Core 0 (Bully), Core 1 (Jak X), and so o
 | 53 | Neopets: The Darkest Faerie | SCUS-97367 | Playable | *Next update:* the crash right after the intro, and the freeze after it, are fixed: the game starts the PS2's vector unit in a way the emulator mishandled. **Set:** VU1 sync on. Tested on a PS4 Pro | SCUS-97469 (demo, the same fix) |
 | 54 | Resident Evil Outbreak File #2 | SLUS-20984 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
 | 55 | Barbie as the Island Princess | SLES-55015 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
+| 56 | Ultimate Spider-Man | SLUS-20870 | Playable | *Next update:* the broken shadows (dark shapes in the wrong places) are gone: the game's own stencil shadows are switched off; Spider-Man's own shadow stays. Tested on a PS4 Pro | SLUS-21285, SLES-53390, SLES-53391, SLES-53672, TCPS-10158 (the same fix, untested) |
 
 ## Good to know
 
