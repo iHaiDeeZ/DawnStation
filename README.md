@@ -1,8 +1,8 @@
 <h1 align="center">DawnStation compatibility list</h1>
 
 <p align="center">
-  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-59-6f42c1">
-  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-201-f0883e">
+  <img alt="Games tested" src="https://img.shields.io/badge/games%20tested-60-6f42c1">
+  <img alt="Discs covered" src="https://img.shields.io/badge/discs%20covered-207-f0883e">
   <img alt="PS4 homebrew" src="https://img.shields.io/badge/PS4-homebrew-003791">
 </p>
 
@@ -25,7 +25,7 @@ those emulators. This is every game tested on DawnStation so far: how far it get
 does about it. The fixes and settings are built in and apply by themselves when the game starts: there's nothing to
 install or set.
 
-**59 games tested:** 48 Playable, 10 Ingame, 1 Loadable. **142 more discs** (other regions, demos)
+**60 games tested:** 49 Playable, 10 Ingame, 1 Loadable. **147 more discs** (other regions, demos)
 get the same fixes or settings, untested.
 
 ## Statuses
@@ -105,6 +105,7 @@ Cores are named as in a game's Options: Core 0 (Bully), Core 1 (Jak X), and so o
 | 57 | Return to Castle Wolfenstein: Operation Resurrection | SLUS-20297 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
 | 58 | Cake Mania: Baker's Challenge | SLUS-21764 | Playable | Runs well without a fix. Tested on a PS4 Pro | |
 | 59 | Haunting Ground | SLUS-21075 | Playable | *Next update:* the dotted lines along the characters' shadows are gone. Tested on a PS4 Pro | SLES-52877 (the same fix, untested) |
+| 60 | Shox | SLUS-20533 | Playable | *Next update:* the hang at the EA intro, the crashes a few seconds into a race and the shimmering mountains are fixed. **Set:** Core 1 (Jak X), Mipmaps on. Tested on a PS4 Pro | SLES-51144, SLES-51250, SLES-51251, SLPS-20246, SLPM-62737 (the same fix, untested) |
 
 ## Good to know
 
