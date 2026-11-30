@@ -141,7 +141,13 @@ patches and settings from Vika2364's collection.
 ## Thanks
 
 - **psdevwiki**, for its PS2 Classics configs, scripts and compatibility notes.
-- **PCSX2**, for its patch collection and its research into how games use the PS2.
+- **PCSX2**, for its research into how games use the PS2, and for its
+  [patch collection](https://github.com/PCSX2/pcsx2_patches), where DawnStation's 60 FPS patches come from.
+- **[DAOWAce](https://github.com/DAOWAce/pcsx2_cheats_collection)** and
+  **[xs1l3n7x](https://github.com/xs1l3n7x/pcsx2_cheats_collection)**, for the PCSX2 cheat collections the in-game
+  Cheats menu downloads from, and the many code makers whose work they gathered.
+- **[xlenore](https://github.com/xlenore/ps2-covers)**, for the PS2 cover collection the library's box art comes
+  from, and the archive.org *512x512 8-bit NTSC PS2 disc* collection for the disc art.
 - **Jvn9207** (PSX-Place), for Tenchu: Fatal Shadows' fix.
 - **Red-Tv**, for Dawn of Mana's 60 FPS patch.
 - **Vika2364**, for a collection of PS2 Classics configs (Pac-Man World 2's includes felixthecat1970's work).
